@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>엔믹스 소개</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐬 엔믹스 소개 🐬</h1>
+    <p>하늘색과 파란빛 속에서 만나는 돌고래 테마의 NMIXX</p>
+  </header>
+
+  <main>
+    <!-- 첫 화면 버튼 -->
+    <section class="buttons main-buttons">
+      <button id="worldview-btn">세계관</button>
+      <button id="members-btn">멤버소개</button>
+      <button id="debut-btn">데뷔일</button>
+      <button id="fandom-btn">팬덤명</button>
+    </section>
+
+    <!-- 멤버 선택 버튼 (초기에는 숨김) -->
+    <section class="buttons member-buttons hidden">
+      <button data-member="릴리">릴리</button>
+      <button data-member="해원">해원</button>
+      <button data-member="설윤">설윤</button>
+      <button data-member="배이">배이</button>
+      <button data-member="지우">지우</button>
+      <button data-member="규진">규진</button>
+    </section>
+
+    <!-- 정보 표시 영역 -->
+    <section id="info-section">
+      <h2>궁금한 정보를 선택해주세요.</h2>
+      <p>버튼을 누르면 해당 정보가 여기에 표시됩니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NMIXX 팬페이지 | Dolphin Theme</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
